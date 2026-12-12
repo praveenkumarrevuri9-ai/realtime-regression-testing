@@ -1,0 +1,11 @@
+{
+  "name": "set_and_hold",
+  "description": "Driver activates cruise control at 100 km/h. The controller must hold the speed against driving resistance.",
+  "cycle_time_ms": 10,
+  "duration_s": 20,
+  "initial_speed_kph": 100,
+  "events": [
+    {"t": 0.0, "main_switch": true},
+    {"t": 1.0, "press": "set"}
+  ]
+}

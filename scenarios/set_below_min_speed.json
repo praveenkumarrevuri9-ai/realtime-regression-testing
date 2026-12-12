@@ -1,0 +1,11 @@
+{
+  "name": "set_below_min_speed",
+  "description": "Driver presses set at 20 km/h, below the minimum of 30 km/h. Cruise control must stay in STANDBY.",
+  "cycle_time_ms": 10,
+  "duration_s": 5,
+  "initial_speed_kph": 20,
+  "events": [
+    {"t": 0.0, "main_switch": true},
+    {"t": 1.0, "press": "set"}
+  ]
+}

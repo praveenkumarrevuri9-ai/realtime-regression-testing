@@ -1,0 +1,14 @@
+{
+  "name": "speed_up_down",
+  "description": "Set at 80 km/h, press + twice (90 km/h), then - once (85 km/h).",
+  "cycle_time_ms": 10,
+  "duration_s": 30,
+  "initial_speed_kph": 80,
+  "events": [
+    {"t": 0.0, "main_switch": true},
+    {"t": 1.0, "press": "set"},
+    {"t": 5.0, "press": "plus"},
+    {"t": 5.5, "press": "plus"},
+    {"t": 18.0, "press": "minus"}
+  ]
+}

@@ -1,0 +1,2109 @@
+[
+ {
+  "t": 0.0,
+  "state": "STANDBY",
+  "set_speed_kph": null,
+  "speed_kph": 99.98,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 0.1,
+  "state": "STANDBY",
+  "set_speed_kph": null,
+  "speed_kph": 99.82,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 0.2,
+  "state": "STANDBY",
+  "set_speed_kph": null,
+  "speed_kph": 99.65,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 0.3,
+  "state": "STANDBY",
+  "set_speed_kph": null,
+  "speed_kph": 99.49,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 0.4,
+  "state": "STANDBY",
+  "set_speed_kph": null,
+  "speed_kph": 99.33,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 0.5,
+  "state": "STANDBY",
+  "set_speed_kph": null,
+  "speed_kph": 99.16,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 0.6,
+  "state": "STANDBY",
+  "set_speed_kph": null,
+  "speed_kph": 99.0,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 0.7,
+  "state": "STANDBY",
+  "set_speed_kph": null,
+  "speed_kph": 98.84,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 0.8,
+  "state": "STANDBY",
+  "set_speed_kph": null,
+  "speed_kph": 98.67,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 0.9,
+  "state": "STANDBY",
+  "set_speed_kph": null,
+  "speed_kph": 98.51,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 1.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.35,
+  "accel_mps2": 0.009
+ },
+ {
+  "t": 1.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.2,
+  "accel_mps2": 0.053
+ },
+ {
+  "t": 1.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.07,
+  "accel_mps2": 0.094
+ },
+ {
+  "t": 1.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.95,
+  "accel_mps2": 0.133
+ },
+ {
+  "t": 1.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.84,
+  "accel_mps2": 0.169
+ },
+ {
+  "t": 1.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.75,
+  "accel_mps2": 0.204
+ },
+ {
+  "t": 1.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.67,
+  "accel_mps2": 0.236
+ },
+ {
+  "t": 1.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.6,
+  "accel_mps2": 0.266
+ },
+ {
+  "t": 1.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.54,
+  "accel_mps2": 0.294
+ },
+ {
+  "t": 1.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.49,
+  "accel_mps2": 0.32
+ },
+ {
+  "t": 2.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.46,
+  "accel_mps2": 0.344
+ },
+ {
+  "t": 2.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.42,
+  "accel_mps2": 0.366
+ },
+ {
+  "t": 2.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.4,
+  "accel_mps2": 0.387
+ },
+ {
+  "t": 2.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.38,
+  "accel_mps2": 0.405
+ },
+ {
+  "t": 2.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.37,
+  "accel_mps2": 0.423
+ },
+ {
+  "t": 2.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.37,
+  "accel_mps2": 0.438
+ },
+ {
+  "t": 2.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.37,
+  "accel_mps2": 0.452
+ },
+ {
+  "t": 2.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.38,
+  "accel_mps2": 0.465
+ },
+ {
+  "t": 2.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.39,
+  "accel_mps2": 0.476
+ },
+ {
+  "t": 2.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.4,
+  "accel_mps2": 0.486
+ },
+ {
+  "t": 3.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.42,
+  "accel_mps2": 0.495
+ },
+ {
+  "t": 3.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.44,
+  "accel_mps2": 0.503
+ },
+ {
+  "t": 3.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.46,
+  "accel_mps2": 0.51
+ },
+ {
+  "t": 3.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.49,
+  "accel_mps2": 0.516
+ },
+ {
+  "t": 3.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.52,
+  "accel_mps2": 0.521
+ },
+ {
+  "t": 3.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.54,
+  "accel_mps2": 0.525
+ },
+ {
+  "t": 3.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.57,
+  "accel_mps2": 0.529
+ },
+ {
+  "t": 3.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.61,
+  "accel_mps2": 0.531
+ },
+ {
+  "t": 3.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.64,
+  "accel_mps2": 0.533
+ },
+ {
+  "t": 3.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.67,
+  "accel_mps2": 0.535
+ },
+ {
+  "t": 4.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.7,
+  "accel_mps2": 0.536
+ },
+ {
+  "t": 4.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.73,
+  "accel_mps2": 0.536
+ },
+ {
+  "t": 4.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.77,
+  "accel_mps2": 0.536
+ },
+ {
+  "t": 4.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.8,
+  "accel_mps2": 0.535
+ },
+ {
+  "t": 4.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.83,
+  "accel_mps2": 0.535
+ },
+ {
+  "t": 4.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.86,
+  "accel_mps2": 0.533
+ },
+ {
+  "t": 4.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.9,
+  "accel_mps2": 0.532
+ },
+ {
+  "t": 4.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.93,
+  "accel_mps2": 0.53
+ },
+ {
+  "t": 4.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.96,
+  "accel_mps2": 0.528
+ },
+ {
+  "t": 4.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.99,
+  "accel_mps2": 0.526
+ },
+ {
+  "t": 5.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.01,
+  "accel_mps2": 0.524
+ },
+ {
+  "t": 5.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.04,
+  "accel_mps2": 0.521
+ },
+ {
+  "t": 5.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.07,
+  "accel_mps2": 0.519
+ },
+ {
+  "t": 5.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.09,
+  "accel_mps2": 0.516
+ },
+ {
+  "t": 5.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.12,
+  "accel_mps2": 0.514
+ },
+ {
+  "t": 5.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.14,
+  "accel_mps2": 0.511
+ },
+ {
+  "t": 5.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.16,
+  "accel_mps2": 0.508
+ },
+ {
+  "t": 5.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.18,
+  "accel_mps2": 0.505
+ },
+ {
+  "t": 5.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.2,
+  "accel_mps2": 0.503
+ },
+ {
+  "t": 5.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.22,
+  "accel_mps2": 0.5
+ },
+ {
+  "t": 6.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.24,
+  "accel_mps2": 0.497
+ },
+ {
+  "t": 6.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.26,
+  "accel_mps2": 0.494
+ },
+ {
+  "t": 6.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.27,
+  "accel_mps2": 0.492
+ },
+ {
+  "t": 6.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.29,
+  "accel_mps2": 0.489
+ },
+ {
+  "t": 6.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.3,
+  "accel_mps2": 0.487
+ },
+ {
+  "t": 6.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.32,
+  "accel_mps2": 0.484
+ },
+ {
+  "t": 6.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.33,
+  "accel_mps2": 0.482
+ },
+ {
+  "t": 6.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.34,
+  "accel_mps2": 0.479
+ },
+ {
+  "t": 6.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.35,
+  "accel_mps2": 0.477
+ },
+ {
+  "t": 6.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.36,
+  "accel_mps2": 0.475
+ },
+ {
+  "t": 7.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.37,
+  "accel_mps2": 0.473
+ },
+ {
+  "t": 7.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.38,
+  "accel_mps2": 0.471
+ },
+ {
+  "t": 7.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.39,
+  "accel_mps2": 0.469
+ },
+ {
+  "t": 7.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.39,
+  "accel_mps2": 0.467
+ },
+ {
+  "t": 7.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.466
+ },
+ {
+  "t": 7.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.464
+ },
+ {
+  "t": 7.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.462
+ },
+ {
+  "t": 7.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.42,
+  "accel_mps2": 0.461
+ },
+ {
+  "t": 7.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.42,
+  "accel_mps2": 0.46
+ },
+ {
+  "t": 7.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.42,
+  "accel_mps2": 0.458
+ },
+ {
+  "t": 8.0,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.3,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 8.1,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.06,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 8.2,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 95.82,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 8.3,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 94.59,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 8.4,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 93.36,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 8.5,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 92.13,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 8.6,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 90.9,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 8.7,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 89.68,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 8.8,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 88.45,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 8.9,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 87.23,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 9.0,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 86.12,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 9.1,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 85.99,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 9.2,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 85.85,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 9.3,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 85.72,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 9.4,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 85.58,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 9.5,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 85.44,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 9.6,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 85.31,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 9.7,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 85.18,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 9.8,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 85.04,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 9.9,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 84.91,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 10.0,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 84.77,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 10.1,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 84.64,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 10.2,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 84.51,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 10.3,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 84.37,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 10.4,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 84.24,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 10.5,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 84.11,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 10.6,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 83.97,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 10.7,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 83.84,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 10.8,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 83.71,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 10.9,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 83.58,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 11.0,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 83.45,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 11.1,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 83.31,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 11.2,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 83.18,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 11.3,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 83.05,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 11.4,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 82.92,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 11.5,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 82.79,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 11.6,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 82.66,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 11.7,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 82.53,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 11.8,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 82.4,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 11.9,
+  "state": "STANDBY",
+  "set_speed_kph": 98.4,
+  "speed_kph": 82.27,
+  "accel_mps2": 0.0
+ },
+ {
+  "t": 12.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 82.22,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 12.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 82.81,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 12.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 83.4,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 12.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 83.98,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 12.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 84.57,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 12.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 85.16,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 12.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 85.74,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 12.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 86.33,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 12.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 86.91,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 12.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 87.49,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 13.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 88.07,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 13.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 88.65,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 13.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 89.23,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 13.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 89.81,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 13.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 90.38,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 13.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 90.96,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 13.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 91.53,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 13.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 92.1,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 13.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 92.67,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 13.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 93.24,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 14.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 93.81,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 14.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 94.38,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 14.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 94.95,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 14.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 95.51,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 14.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 96.08,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 14.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 96.64,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 14.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.2,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 14.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 97.76,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 14.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.32,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 14.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.88,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 15.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 99.43,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 15.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 99.99,
+  "accel_mps2": 2.0
+ },
+ {
+  "t": 15.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 100.52,
+  "accel_mps2": 1.868
+ },
+ {
+  "t": 15.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 101.0,
+  "accel_mps2": 1.702
+ },
+ {
+  "t": 15.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 101.41,
+  "accel_mps2": 1.547
+ },
+ {
+  "t": 15.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 101.77,
+  "accel_mps2": 1.402
+ },
+ {
+  "t": 15.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.08,
+  "accel_mps2": 1.266
+ },
+ {
+  "t": 15.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.34,
+  "accel_mps2": 1.14
+ },
+ {
+  "t": 15.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.55,
+  "accel_mps2": 1.022
+ },
+ {
+  "t": 15.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.73,
+  "accel_mps2": 0.914
+ },
+ {
+  "t": 16.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.87,
+  "accel_mps2": 0.813
+ },
+ {
+  "t": 16.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.97,
+  "accel_mps2": 0.721
+ },
+ {
+  "t": 16.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 103.04,
+  "accel_mps2": 0.637
+ },
+ {
+  "t": 16.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 103.08,
+  "accel_mps2": 0.56
+ },
+ {
+  "t": 16.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 103.1,
+  "accel_mps2": 0.49
+ },
+ {
+  "t": 16.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 103.09,
+  "accel_mps2": 0.426
+ },
+ {
+  "t": 16.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 103.06,
+  "accel_mps2": 0.369
+ },
+ {
+  "t": 16.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 103.01,
+  "accel_mps2": 0.318
+ },
+ {
+  "t": 16.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.94,
+  "accel_mps2": 0.272
+ },
+ {
+  "t": 16.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.86,
+  "accel_mps2": 0.232
+ },
+ {
+  "t": 17.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.77,
+  "accel_mps2": 0.197
+ },
+ {
+  "t": 17.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.66,
+  "accel_mps2": 0.166
+ },
+ {
+  "t": 17.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.54,
+  "accel_mps2": 0.14
+ },
+ {
+  "t": 17.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.42,
+  "accel_mps2": 0.117
+ },
+ {
+  "t": 17.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.29,
+  "accel_mps2": 0.099
+ },
+ {
+  "t": 17.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.15,
+  "accel_mps2": 0.084
+ },
+ {
+  "t": 17.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 102.01,
+  "accel_mps2": 0.072
+ },
+ {
+  "t": 17.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 101.86,
+  "accel_mps2": 0.063
+ },
+ {
+  "t": 17.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 101.71,
+  "accel_mps2": 0.057
+ },
+ {
+  "t": 17.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 101.56,
+  "accel_mps2": 0.053
+ },
+ {
+  "t": 18.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 101.41,
+  "accel_mps2": 0.052
+ },
+ {
+  "t": 18.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 101.27,
+  "accel_mps2": 0.052
+ },
+ {
+  "t": 18.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 101.12,
+  "accel_mps2": 0.055
+ },
+ {
+  "t": 18.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 100.97,
+  "accel_mps2": 0.059
+ },
+ {
+  "t": 18.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 100.82,
+  "accel_mps2": 0.064
+ },
+ {
+  "t": 18.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 100.68,
+  "accel_mps2": 0.071
+ },
+ {
+  "t": 18.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 100.54,
+  "accel_mps2": 0.079
+ },
+ {
+  "t": 18.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 100.41,
+  "accel_mps2": 0.088
+ },
+ {
+  "t": 18.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 100.27,
+  "accel_mps2": 0.098
+ },
+ {
+  "t": 18.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 100.15,
+  "accel_mps2": 0.108
+ },
+ {
+  "t": 19.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 100.02,
+  "accel_mps2": 0.12
+ },
+ {
+  "t": 19.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 99.9,
+  "accel_mps2": 0.131
+ },
+ {
+  "t": 19.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 99.79,
+  "accel_mps2": 0.143
+ },
+ {
+  "t": 19.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 99.68,
+  "accel_mps2": 0.155
+ },
+ {
+  "t": 19.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 99.57,
+  "accel_mps2": 0.168
+ },
+ {
+  "t": 19.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 99.47,
+  "accel_mps2": 0.18
+ },
+ {
+  "t": 19.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 99.37,
+  "accel_mps2": 0.193
+ },
+ {
+  "t": 19.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 99.28,
+  "accel_mps2": 0.206
+ },
+ {
+  "t": 19.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 99.2,
+  "accel_mps2": 0.218
+ },
+ {
+  "t": 19.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 99.11,
+  "accel_mps2": 0.231
+ },
+ {
+  "t": 20.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 99.04,
+  "accel_mps2": 0.243
+ },
+ {
+  "t": 20.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.96,
+  "accel_mps2": 0.255
+ },
+ {
+  "t": 20.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.89,
+  "accel_mps2": 0.267
+ },
+ {
+  "t": 20.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.83,
+  "accel_mps2": 0.278
+ },
+ {
+  "t": 20.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.77,
+  "accel_mps2": 0.29
+ },
+ {
+  "t": 20.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.71,
+  "accel_mps2": 0.3
+ },
+ {
+  "t": 20.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.66,
+  "accel_mps2": 0.311
+ },
+ {
+  "t": 20.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.61,
+  "accel_mps2": 0.321
+ },
+ {
+  "t": 20.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.57,
+  "accel_mps2": 0.331
+ },
+ {
+  "t": 20.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.53,
+  "accel_mps2": 0.34
+ },
+ {
+  "t": 21.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.49,
+  "accel_mps2": 0.349
+ },
+ {
+  "t": 21.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.46,
+  "accel_mps2": 0.358
+ },
+ {
+  "t": 21.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.42,
+  "accel_mps2": 0.366
+ },
+ {
+  "t": 21.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.374
+ },
+ {
+  "t": 21.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.37,
+  "accel_mps2": 0.381
+ },
+ {
+  "t": 21.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.35,
+  "accel_mps2": 0.388
+ },
+ {
+  "t": 21.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.33,
+  "accel_mps2": 0.395
+ },
+ {
+  "t": 21.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.31,
+  "accel_mps2": 0.401
+ },
+ {
+  "t": 21.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.29,
+  "accel_mps2": 0.407
+ },
+ {
+  "t": 21.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.28,
+  "accel_mps2": 0.412
+ },
+ {
+  "t": 22.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.27,
+  "accel_mps2": 0.417
+ },
+ {
+  "t": 22.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.26,
+  "accel_mps2": 0.422
+ },
+ {
+  "t": 22.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.25,
+  "accel_mps2": 0.426
+ },
+ {
+  "t": 22.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.24,
+  "accel_mps2": 0.431
+ },
+ {
+  "t": 22.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.24,
+  "accel_mps2": 0.434
+ },
+ {
+  "t": 22.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.23,
+  "accel_mps2": 0.438
+ },
+ {
+  "t": 22.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.23,
+  "accel_mps2": 0.441
+ },
+ {
+  "t": 22.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.23,
+  "accel_mps2": 0.444
+ },
+ {
+  "t": 22.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.23,
+  "accel_mps2": 0.447
+ },
+ {
+  "t": 22.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.23,
+  "accel_mps2": 0.449
+ },
+ {
+  "t": 23.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.23,
+  "accel_mps2": 0.451
+ },
+ {
+  "t": 23.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.23,
+  "accel_mps2": 0.453
+ },
+ {
+  "t": 23.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.23,
+  "accel_mps2": 0.455
+ },
+ {
+  "t": 23.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.23,
+  "accel_mps2": 0.456
+ },
+ {
+  "t": 23.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.24,
+  "accel_mps2": 0.458
+ },
+ {
+  "t": 23.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.24,
+  "accel_mps2": 0.459
+ },
+ {
+  "t": 23.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.25,
+  "accel_mps2": 0.46
+ },
+ {
+  "t": 23.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.25,
+  "accel_mps2": 0.461
+ },
+ {
+  "t": 23.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.26,
+  "accel_mps2": 0.462
+ },
+ {
+  "t": 23.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.26,
+  "accel_mps2": 0.462
+ },
+ {
+  "t": 24.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.27,
+  "accel_mps2": 0.463
+ },
+ {
+  "t": 24.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.27,
+  "accel_mps2": 0.463
+ },
+ {
+  "t": 24.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.28,
+  "accel_mps2": 0.463
+ },
+ {
+  "t": 24.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.28,
+  "accel_mps2": 0.463
+ },
+ {
+  "t": 24.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.29,
+  "accel_mps2": 0.463
+ },
+ {
+  "t": 24.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.29,
+  "accel_mps2": 0.463
+ },
+ {
+  "t": 24.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.3,
+  "accel_mps2": 0.463
+ },
+ {
+  "t": 24.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.3,
+  "accel_mps2": 0.463
+ },
+ {
+  "t": 24.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.31,
+  "accel_mps2": 0.463
+ },
+ {
+  "t": 24.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.31,
+  "accel_mps2": 0.463
+ },
+ {
+  "t": 25.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.32,
+  "accel_mps2": 0.463
+ },
+ {
+  "t": 25.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.32,
+  "accel_mps2": 0.462
+ },
+ {
+  "t": 25.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.33,
+  "accel_mps2": 0.462
+ },
+ {
+  "t": 25.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.33,
+  "accel_mps2": 0.461
+ },
+ {
+  "t": 25.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.34,
+  "accel_mps2": 0.461
+ },
+ {
+  "t": 25.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.34,
+  "accel_mps2": 0.461
+ },
+ {
+  "t": 25.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.35,
+  "accel_mps2": 0.46
+ },
+ {
+  "t": 25.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.35,
+  "accel_mps2": 0.46
+ },
+ {
+  "t": 25.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.36,
+  "accel_mps2": 0.459
+ },
+ {
+  "t": 25.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.36,
+  "accel_mps2": 0.459
+ },
+ {
+  "t": 26.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.36,
+  "accel_mps2": 0.458
+ },
+ {
+  "t": 26.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.37,
+  "accel_mps2": 0.458
+ },
+ {
+  "t": 26.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.37,
+  "accel_mps2": 0.457
+ },
+ {
+  "t": 26.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.37,
+  "accel_mps2": 0.457
+ },
+ {
+  "t": 26.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.38,
+  "accel_mps2": 0.457
+ },
+ {
+  "t": 26.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.38,
+  "accel_mps2": 0.456
+ },
+ {
+  "t": 26.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.38,
+  "accel_mps2": 0.456
+ },
+ {
+  "t": 26.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.38,
+  "accel_mps2": 0.455
+ },
+ {
+  "t": 26.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.39,
+  "accel_mps2": 0.455
+ },
+ {
+  "t": 26.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.39,
+  "accel_mps2": 0.454
+ },
+ {
+  "t": 27.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.39,
+  "accel_mps2": 0.454
+ },
+ {
+  "t": 27.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.39,
+  "accel_mps2": 0.454
+ },
+ {
+  "t": 27.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.39,
+  "accel_mps2": 0.453
+ },
+ {
+  "t": 27.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.39,
+  "accel_mps2": 0.453
+ },
+ {
+  "t": 27.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.453
+ },
+ {
+  "t": 27.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.452
+ },
+ {
+  "t": 27.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.452
+ },
+ {
+  "t": 27.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.452
+ },
+ {
+  "t": 27.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.451
+ },
+ {
+  "t": 27.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.451
+ },
+ {
+  "t": 28.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.451
+ },
+ {
+  "t": 28.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.451
+ },
+ {
+  "t": 28.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.45
+ },
+ {
+  "t": 28.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.45
+ },
+ {
+  "t": 28.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.4,
+  "accel_mps2": 0.45
+ },
+ {
+  "t": 28.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.45
+ },
+ {
+  "t": 28.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.45
+ },
+ {
+  "t": 28.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.45
+ },
+ {
+  "t": 28.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.449
+ },
+ {
+  "t": 28.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.449
+ },
+ {
+  "t": 29.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.449
+ },
+ {
+  "t": 29.1,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.449
+ },
+ {
+  "t": 29.2,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.449
+ },
+ {
+  "t": 29.3,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.449
+ },
+ {
+  "t": 29.4,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.449
+ },
+ {
+  "t": 29.5,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.449
+ },
+ {
+  "t": 29.6,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.449
+ },
+ {
+  "t": 29.7,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.449
+ },
+ {
+  "t": 29.8,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.449
+ },
+ {
+  "t": 29.9,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.448
+ },
+ {
+  "t": 30.0,
+  "state": "ACTIVE",
+  "set_speed_kph": 98.4,
+  "speed_kph": 98.41,
+  "accel_mps2": 0.448
+ }
+]

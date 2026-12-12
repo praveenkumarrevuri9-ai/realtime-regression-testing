@@ -1,0 +1,13 @@
+{
+  "name": "main_switch_off",
+  "description": "Cruise control active, then the main switch is turned off. State must be OFF and the set speed cleared.",
+  "cycle_time_ms": 10,
+  "duration_s": 10,
+  "initial_speed_kph": 120,
+  "events": [
+    {"t": 0.0, "main_switch": true},
+    {"t": 1.0, "press": "set"},
+    {"t": 5.0, "main_switch": false},
+    {"t": 6.0, "press": "resume"}
+  ]
+}

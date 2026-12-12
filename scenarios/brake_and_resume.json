@@ -1,0 +1,14 @@
+{
+  "name": "brake_and_resume",
+  "description": "Cruise control active at 100 km/h, driver brakes for 1 s (deactivates), then presses resume.",
+  "cycle_time_ms": 10,
+  "duration_s": 30,
+  "initial_speed_kph": 100,
+  "events": [
+    {"t": 0.0, "main_switch": true},
+    {"t": 1.0, "press": "set"},
+    {"t": 8.0, "brake_pedal": true},
+    {"t": 9.0, "brake_pedal": false},
+    {"t": 12.0, "press": "resume"}
+  ]
+}
