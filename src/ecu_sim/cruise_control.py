@@ -28,7 +28,7 @@ class CCConfig:
     min_set_speed_kph: float = 30.0
     max_set_speed_kph: float = 180.0
     speed_step_kph: float = 5.0
-    max_accel_mps2: float = 3.0
+    max_accel_mps2: float = 2.0
     max_decel_mps2: float = 3.0
     kp: float = 1.0          # proportional gain (1/s)
     ki: float = 0.5          # integral gain (1/s^2)
