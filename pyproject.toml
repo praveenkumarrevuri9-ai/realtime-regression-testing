@@ -1,6 +1,6 @@
 [project]
 name = "ecu-sim"
-version = "1.0.0"
+version = "1.0.1"
 description = "Simulated cruise control ECU with automated regression tests"
 readme = "README.md"
 requires-python = ">=3.10"
