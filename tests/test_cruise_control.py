@@ -137,3 +137,9 @@ def test_integral_reset_after_deactivation():
         cc.step(on(vehicle_speed_kph=80))      # build up integral
     cc.step(on(brake_pedal=True, vehicle_speed_kph=80))
     assert cc._integral == 0.0
+
+
+
+def test_default_accel_limit_is_comfort_value():
+    """Problem report #2: max acceleration must stay at 2.0 m/s²."""
+    assert CCConfig().max_accel_mps2 == 2.0
